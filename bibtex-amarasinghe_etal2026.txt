@@ -1,7 +1,8 @@
-@misc{amarasinghe2026uncertainty,
-      title={Uncertainty-Aware Estimation of Mis/Disinformation Prevalence on Social Media}, 
-      author={Ishari Amarasinghe and Salvatore Romano and Jacopo Amidei and Emmanuel M. Vincent and Andreas Kaltenbrunner},
-      year={2026},
-      eprint={2603.11058},
-      url={https://arxiv.org/abs/2603.11058}, 
+@article{amarasinghe2026uncertainty,
+  title={Uncertainty-aware estimation of mis/disinformation prevalence on social media},
+  author={Amarasinghe, Ishari and Romano, Salvatore and Amidei, Jacopo and Vincent, Emmanuel M and Kaltenbrunner, Andreas},
+  journal={EPJ Data Science},
+  pages={1--40},
+  year={2026},
+  publisher={Springer}
 }
