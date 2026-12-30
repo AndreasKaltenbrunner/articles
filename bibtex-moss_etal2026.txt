@@ -1,10 +1,11 @@
-@Article{moss2026-globalModel,
+@article{moss2026-globalModel,
 AUTHOR = {Moss, F. and Mejova, Y. and Kaltenbrunner, A. and Downing, T. and van den Homberg, M. and Ndirangu, P. and Milano, L. and Kalimeri, K.},
 TITLE = {Global Sub-national Impact-based Forecasting for Tropical Cyclones Using Open Data: Combining Machine Learning and Exposure-based Approaches},
-JOURNAL = {EGUsphere},
-VOLUME = {2026},
+JOURNAL = {Natural Hazards and Earth System Sciences},
+VOLUME = {26},
 YEAR = {2026},
-PAGES = {1--38},
-URL = {https://egusphere.copernicus.org/preprints/2026/egusphere-2026-1996/},
-DOI = {10.5194/egusphere-2026-1996}
+NUMBER = {12},
+PAGES = {6629--6663},
+URL = {https://nhess.copernicus.org/articles/26/6629/2026/},
+DOI = {10.5194/nhess-26-6629-2026}
 }
